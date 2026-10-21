@@ -17,6 +17,8 @@ sudo bash -c 'echo "mode: oem" > /usr/share/desktop-provision/whitelabel.yaml' #
 
 ## Nerd Fonts
 
+### Ubuntu
+
 Installing [Nerd Fonts] (Hack Nerd Font, in this case):
 
 ```bash
@@ -28,5 +30,9 @@ fc-cache -fv
 ```
 
 Once the fonts are installed, they can be used or selected (for example, in the terminal).
+
+### macOS
+
+Drag-and-drop the `.zip` file into the Font Book app to install the fonts.
 
 [Nerd Fonts]: https://www.nerdfonts.com/ ()
