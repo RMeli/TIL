@@ -8,6 +8,10 @@ repo_url = "https://github.com/RMeli/TIL"
 
 nav = [
   {"TIL" = "index.md"},
+  {"AI" = [
+  	"ai/skills.md",
+	  "ai/tools.md"
+  ]},
   {"Containers" = "containers/containers.md"},
   {"Development" = [
   	"develop/cmake.md",
