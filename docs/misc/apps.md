@@ -24,6 +24,8 @@ List of interesting apps.
 * [gh]: GitHub CLI
 * [duf]: disk usage utility
 * [btop]: resource monitor
+* [glow]: render markdown on the CLI
+* [zoxide]: smarter `cd` command
 
 [bat]: https://github.com/sharkdp/bat
 [diff-so-fancy]: https://github.com/so-fancy/diff-so-fancy
@@ -42,3 +44,5 @@ List of interesting apps.
 [EasyDMG]: https://easydmg.app
 [Homebrew]: https://brew.sh/
 [Cyberduck]: https://cyberduck.io/
+[glow]: https://github.com/charmbracelet/glow
+[zoxide]: https://github.com/ajeetdsouza/zoxide
