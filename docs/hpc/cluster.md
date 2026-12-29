@@ -1,5 +1,37 @@
 # HPC Clusters
 
+## Multi-architecture installations
+
+Some clusters have a filesystem shared between nodes with a different architecture.
+The following configuration in `.bashrc` allows to keep software separate for different architectures:
+```bash
+export UARCH=$(uname -m)
+export MACHINE=$(uname -n)
+
+export XDG_BASE=$HOME/.local
+export XDG_BASE_PLATFORM=$XDG_BASE/$UARCH
+export XDG_CONFIG_HOME=$HOME/.config                  # shared
+export XDG_STATE_HOME=$XDG_BASE/state/$MACHINE        # per machine
+export XDG_CACHE_HOME=$XDG_BASE_PLATFORM/cache        # per arch
+export XDG_DATA_HOME=$XDG_BASE_PLATFORM/share         # per arch
+export XDG_BIN_HOME=$XDG_BASE_PLATFORM/bin            # per arch
+```
+
+??? tip "`uv` multi-arch installation"
+    ```bash
+    curl -LsSf https://astral.sh/uv/install.sh | UV_INSTALL_DIR=$XDG_BIN_HOME UV_NO_MODIFY_PATH=1 sh
+    ``` 
+
+??? tip "`opencode` multi-arch installation"
+    ```bash
+    curl -fsSL https://opencode.ai/v2/install | HOME=$XDG_BASE_PLATFORM bash -s -- --no-modify-path
+    ```
+
+??? tip "`herdr` TUI multi-arch installation"
+    ```bash
+    curl -fsSL https://herdr.dev/install.sh | HERDR_INSTALL_DIR=$XDG_BIN_HOME sh
+    ```
+
 ## From node ID to xname
 
 Component names (xnames) identify the geolocation for hardware components in the HPE Cray EX system.
